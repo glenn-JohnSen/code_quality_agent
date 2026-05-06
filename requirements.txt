@@ -1,0 +1,4 @@
+PyGithub==1.78.0
+openai==1.7.0
+pytest==7.4.0
+python-dotenv==1.0.0
